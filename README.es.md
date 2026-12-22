@@ -78,6 +78,27 @@ Participé en todas las fases del proyecto (análisis, diseño, desarrollo y pru
 
 El equipo trabajó por sprints. Una lección que me dejó este proyecto es que el esquema de la base de datos se modificó a mano en lugar de usar migraciones, lo que provocó inconsistencias entre la base de datos y el código; en mi proyecto posterior apliqué el enfoque contrario, con migraciones versionadas.
 
+## Capturas de pantalla
+
+La interfaz está en español. Todos los datos mostrados son de ejemplo.
+
+<table>
+<tr>
+<td colspan="2" align="center"><img src="docs/images/04-documents.png" alt="Pantalla de carga de documentos"><br><sub>Documentos: carga por tipo de documento</sub></td>
+</tr>
+<tr>
+<td colspan="2" align="center"><img src="docs/images/05-courses.png" alt="Pantalla de gestión de cursos"><br><sub>Cursos: gestión, filtros y publicación</sub></td>
+</tr>
+<tr>
+<td width="50%" align="center"><img src="docs/images/01-register.png" alt="Selección del tipo de cuenta"><br><sub>Registro de usuarios: tipo de cuenta y verificación por correo</sub></td>
+<td width="50%" align="center"><img src="docs/images/02-register-student.png" alt="Formulario de registro de estudiante"><br><sub>Registro de usuarios: formulario de estudiante</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="docs/images/03-register-company.png" alt="Formulario de registro de empresa"><br><sub>Registro de usuarios: formulario de empresa</sub></td>
+<td align="center"><img src="docs/images/06-statistics.png" alt="Panel de estadísticas"><br><sub>Estadísticas: ofertas y postulaciones</sub></td>
+</tr>
+</table>
+
 ## Stack tecnológico
 
 | Capa | Tecnologías |
