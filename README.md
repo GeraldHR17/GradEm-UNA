@@ -78,6 +78,27 @@ I worked in all the phases of the project (analysis, design, development and tes
 
 The team worked in sprints. One lesson I took from this project is that the database schema was changed by hand instead of through migrations, which caused mismatches between the database and the code; I applied the opposite approach, versioned migrations, in my later project.
 
+## Screenshots
+
+The interface is in Spanish. All data shown is sample data.
+
+<table>
+<tr>
+<td colspan="2" align="center"><img src="docs/images/04-documents.png" alt="Document upload screen"><br><sub>Documents: upload by document type</sub></td>
+</tr>
+<tr>
+<td colspan="2" align="center"><img src="docs/images/05-courses.png" alt="Course management screen"><br><sub>Courses: management, filters and publishing</sub></td>
+</tr>
+<tr>
+<td width="50%" align="center"><img src="docs/images/01-register.png" alt="Account type selection"><br><sub>User registration: account type and e-mail verification</sub></td>
+<td width="50%" align="center"><img src="docs/images/02-register-student.png" alt="Student registration form"><br><sub>User registration: student form</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="docs/images/03-register-company.png" alt="Company registration form"><br><sub>User registration: company form</sub></td>
+<td align="center"><img src="docs/images/06-statistics.png" alt="Statistics dashboard"><br><sub>Statistics: offers and applications</sub></td>
+</tr>
+</table>
+
 ## Tech stack
 
 | Layer | Technologies |
