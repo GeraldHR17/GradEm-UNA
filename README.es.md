@@ -78,6 +78,12 @@ Participé en todas las fases del proyecto (análisis, diseño, desarrollo y pru
 
 El equipo trabajó por sprints. Una lección que me dejó este proyecto es que el esquema de la base de datos se modificó a mano en lugar de usar migraciones, lo que provocó inconsistencias entre la base de datos y el código; en mi proyecto posterior apliqué el enfoque contrario, con migraciones versionadas.
 
+## Demo
+
+Recorrido por el sistema (interfaz en español, datos de ejemplo).
+
+https://github.com/user-attachments/assets/a3911d9c-0a65-45e7-8c86-37ac6393b405
+
 ## Capturas de pantalla
 
 La interfaz está en español. Todos los datos mostrados son de ejemplo.
