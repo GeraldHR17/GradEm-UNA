@@ -78,6 +78,16 @@ I worked in all the phases of the project (analysis, design, development and tes
 
 The team worked in sprints. One lesson I took from this project is that the database schema was changed by hand instead of through migrations, which caused mismatches between the database and the code; I applied the opposite approach, versioned migrations, in my later project.
 
+## Demo
+
+A walkthrough of the system (interface in Spanish, sample data).
+
+
+
+https://github.com/user-attachments/assets/a3911d9c-0a65-45e7-8c86-37ac6393b405
+
+
+
 ## Screenshots
 
 The interface is in Spanish. All data shown is sample data.
